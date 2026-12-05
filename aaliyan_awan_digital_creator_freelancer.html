@@ -1,0 +1,1778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aaliyan Awan — Digital Creator &amp; Freelancer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['Fraunces', 'serif'],
+          },
+          colors: {
+            coralpop: '#DE7272',
+            tangerine: '#FFCA88',
+            citrus: '#FFF6A9',
+            mintpop: '#B4E4D6',
+            cobaltpop: '#3B6BFF',
+            violetpop: '#8B5CF6',
+            ivory: '#FFFDF9',
+            inkdeep: '#141518',
+            softband: '#F5F6FF',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --coralpop: #DE7272;
+      --tangerine: #FFCA88;
+      --citrus: #FFF6A9;
+      --mintpop: #B4E4D6;
+      --cobaltpop: #3B6BFF;
+      --violetpop: '#8B5CF6';
+      --ivory: #FFFDF9;
+      --inkdeep: #141518;
+      --softband: #F5F6FF;
+      --reel-scrub: 0;
+      --scroll-vel: 0;
+      --page-progress: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--ivory);
+      color: var(--inkdeep);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Eye-Catching Multi-Color Editorial Backdrop */
+    .vivid-backdrop {
+      background-color: var(--ivory);
+      background-image:
+        radial-gradient(circle at 8% 7%, rgba(222, 114, 114, 0.22) 0%, transparent 40%),
+        radial-gradient(circle at 92% 11%, rgba(255, 202, 136, 0.28) 0%, transparent 42%),
+        radial-gradient(circle at 84% 48%, rgba(59, 107, 255, 0.14) 0%, transparent 44%),
+        radial-gradient(circle at 52% 30%, rgba(139, 92, 246, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 18% 66%, rgba(255, 246, 169, 0.42) 0%, transparent 46%),
+        radial-gradient(circle at 76% 88%, rgba(180, 228, 214, 0.34) 0%, transparent 46%);
+    }
+
+    .rainbow-stripe {
+      height: 6px;
+      background: linear-gradient(
+        90deg,
+        var(--coralpop) 0%,
+        var(--coralpop) 16.66%,
+        var(--tangerine) 16.66%,
+        var(--tangerine) 33.33%,
+        var(--citrus) 33.33%,
+        var(--citrus) 50%,
+        var(--mintpop) 50%,
+        var(--mintpop) 66.66%,
+        var(--cobaltpop) 66.66%,
+        var(--cobaltpop) 83.33%,
+        #8B5CF6 83.33%,
+        #8B5CF6 100%
+      );
+    }
+
+    /* Vibrant Color Band Accents */
+    .band-coral-wash {
+      background: linear-gradient(125deg, rgba(222, 114, 114, 0.16) 0%, rgba(255, 202, 136, 0.20) 52%, rgba(255, 246, 169, 0.24) 100%);
+    }
+
+    .band-mint-violet {
+      background: linear-gradient(135deg, rgba(180, 228, 214, 0.24) 0%, rgba(59, 107, 255, 0.10) 50%, rgba(139, 92, 246, 0.14) 100%);
+    }
+
+    .band-citrus-coral {
+      background: linear-gradient(120deg, rgba(255, 246, 169, 0.34) 0%, rgba(255, 202, 136, 0.22) 50%, rgba(222, 114, 114, 0.16) 100%);
+    }
+
+    /* Preloader */
+    #preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: var(--inkdeep);
+      color: var(--ivory);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease;
+    }
+
+    #preloader.is-done {
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Playful Kinetic Typography & Magnetic Physics */
+    .kinetic-word {
+      display: inline-block;
+      transform-origin: center bottom;
+      will-change: transform;
+      transition: color 0.25s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .kinetic-word:hover {
+      transform: translateY(-6px) scale(1.06) rotate(-2deg);
+    }
+
+    .magnetic-btn,
+    .magnetic-pill {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      will-change: transform;
+      transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .magnetic-btn:hover {
+      box-shadow: 0 16px 32px -10px rgba(20, 21, 24, 0.28);
+    }
+
+    /* Continuous Scroll-Scrubbed Kinetic Marquee Ribbons */
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      will-change: transform;
+      animation: marqueeLoop 24s linear infinite;
+    }
+
+    .marquee-track.reverse {
+      animation-direction: reverse;
+      animation-duration: 28s;
+    }
+
+    @keyframes marqueeLoop {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .scrub-marquee-wrap {
+      transform: translate3d(calc((var(--page-progress) - 0.5) * -140px), 0, 0)
+        rotate(calc(var(--scroll-vel) * 0.18deg));
+      transition: transform 0.08s linear;
+    }
+
+    .scrub-marquee-wrap.alt {
+      transform: translate3d(calc((var(--page-progress) - 0.5) * 140px), 0, 0)
+        rotate(calc(var(--scroll-vel) * -0.18deg));
+      transition: transform 0.08s linear;
+    }
+
+    /* Rotating 3D-Styled Stickers & Badges */
+    .sticker-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid rgba(20, 21, 24, 0.18);
+      box-shadow: 0 10px 24px -8px rgba(20, 21, 24, 0.18);
+      will-change: transform;
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .sticker-badge:hover {
+      transform: scale(1.1) rotate(8deg);
+    }
+
+    @keyframes stickerSpinSlow {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .spin-badge-slow {
+      animation: stickerSpinSlow 16s linear infinite;
+    }
+
+    .scrub-sticker {
+      transform: rotate(calc(var(--page-progress) * 360deg + var(--scroll-vel) * 2deg));
+      transition: transform 0.08s linear;
+    }
+
+    /* 3D Cube & Layered Motion Elements */
+    .stage-3d {
+      perspective: 1250px;
+      transform-style: preserve-3d;
+    }
+
+    .cube-3d-wrap {
+      width: 116px;
+      height: 116px;
+      perspective: 1250px;
+    }
+
+    .cube-3d-wrap.sm {
+      width: 44px;
+      height: 44px;
+    }
+
+    .cube-3d-wrap.lg {
+      width: 164px;
+      height: 164px;
+    }
+
+    .cube-3d {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      animation: cubeFloatSpin 9s ease-in-out infinite;
+    }
+
+    .cube-3d.spin-fast {
+      animation: cubeLoaderSpin 2.5s linear infinite;
+    }
+
+    .cube-face {
+      position: absolute;
+      inset: 0;
+      border-radius: 18px;
+      border: 1.5px solid rgba(20, 21, 24, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      backface-visibility: visible;
+      box-shadow: inset 0 0 24px rgba(255, 253, 249, 0.55);
+    }
+
+    .cube-3d-wrap.sm .cube-face {
+      border-radius: 10px;
+      border-width: 1px;
+    }
+
+    .cube-3d-wrap.lg .cube-face {
+      border-radius: 24px;
+    }
+
+    .cube-3d-wrap:not(.sm):not(.lg) .face-front  { transform: translateZ(58px); background: rgba(222, 114, 114, 0.92); color: #141518; }
+    .cube-3d-wrap:not(.sm):not(.lg) .face-back   { transform: rotateY(180deg) translateZ(58px); background: rgba(180, 228, 214, 0.94); color: #141518; }
+    .cube-3d-wrap:not(.sm):not(.lg) .face-right  { transform: rotateY(90deg) translateZ(58px); background: rgba(255, 202, 136, 0.94); color: #141518; }
+    .cube-3d-wrap:not(.sm):not(.lg) .face-left   { transform: rotateY(-90deg) translateZ(58px); background: rgba(255, 246, 169, 0.96); color: #141518; }
+    .cube-3d-wrap:not(.sm):not(.lg) .face-top    { transform: rotateX(90deg) translateZ(58px); background: rgba(59, 107, 255, 0.88); color: #FFFDF9; }
+    .cube-3d-wrap:not(.sm):not(.lg) .face-bottom { transform: rotateX(-90deg) translateZ(58px); background: rgba(139, 92, 246, 0.88); color: #FFFDF9; }
+
+    .cube-3d-wrap.sm .face-front  { transform: translateZ(22px); background: #DE7272; color: #141518; font-size: 11px; }
+    .cube-3d-wrap.sm .face-back   { transform: rotateY(180deg) translateZ(22px); background: #B4E4D6; color: #141518; font-size: 11px; }
+    .cube-3d-wrap.sm .face-right  { transform: rotateY(90deg) translateZ(22px); background: #FFCA88; color: #141518; font-size: 11px; }
+    .cube-3d-wrap.sm .face-left   { transform: rotateY(-90deg) translateZ(22px); background: #FFF6A9; color: #141518; font-size: 11px; }
+    .cube-3d-wrap.sm .face-top    { transform: rotateX(90deg) translateZ(22px); background: #3B6BFF; color: #FFFDF9; font-size: 11px; }
+    .cube-3d-wrap.sm .face-bottom { transform: rotateX(-90deg) translateZ(22px); background: #8B5CF6; color: #FFFDF9; font-size: 11px; }
+
+    .cube-3d-wrap.lg .face-front  { transform: translateZ(82px); background: rgba(222, 114, 114, 0.92); color: #141518; }
+    .cube-3d-wrap.lg .face-back   { transform: rotateY(180deg) translateZ(82px); background: rgba(180, 228, 214, 0.94); color: #141518; }
+    .cube-3d-wrap.lg .face-right  { transform: rotateY(90deg) translateZ(82px); background: rgba(255, 202, 136, 0.94); color: #141518; }
+    .cube-3d-wrap.lg .face-left   { transform: rotateY(-90deg) translateZ(82px); background: rgba(255, 246, 169, 0.96); color: #141518; }
+    .cube-3d-wrap.lg .face-top    { transform: rotateX(90deg) translateZ(82px); background: rgba(59, 107, 255, 0.88); color: #FFFDF9; }
+    .cube-3d-wrap.lg .face-bottom { transform: rotateX(-90deg) translateZ(82px); background: rgba(139, 92, 246, 0.88); color: #FFFDF9; }
+
+    /* Interactive 3D Tilt Cards, Zoom & Shine */
+    .play-card-3d {
+      position: relative;
+      overflow: hidden;
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+      box-shadow: 0 14px 32px -12px rgba(20, 21, 24, 0.14);
+    }
+
+    .play-card-3d::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at var(--shine-x, 50%) var(--shine-y, 50%), rgba(255, 255, 255, 0.45) 0%, transparent 58%);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .play-card-3d:hover::after {
+      opacity: 1;
+    }
+
+    .play-card-3d:hover {
+      box-shadow: 0 26px 52px -14px rgba(20, 21, 24, 0.24);
+    }
+
+    /* Scroll-Scrubbed Kinetic Stage */
+    .kinetic-stage-box {
+      position: relative;
+      overflow: hidden;
+      border-radius: 2rem;
+      background: linear-gradient(135deg, #FFFDF9 0%, #FFF6E6 48%, #EEF2FF 100%);
+      border: 1.5px solid rgba(20, 21, 24, 0.14);
+      box-shadow: 0 22px 48px -18px rgba(20, 21, 24, 0.18);
+      touch-action: none;
+    }
+
+    .scrub-ribbon-left {
+      transform: translate3d(calc((var(--reel-scrub) - 0.5) * -105px), calc((var(--reel-scrub) - 0.5) * 26px), 0)
+        rotate(calc((var(--reel-scrub) - 0.5) * -11deg));
+      transition: transform 0.06s linear;
+    }
+
+    .scrub-ribbon-right {
+      transform: translate3d(calc((var(--reel-scrub) - 0.5) * 105px), calc((var(--reel-scrub) - 0.5) * -26px), 0)
+        rotate(calc((var(--reel-scrub) - 0.5) * 11deg));
+      transition: transform 0.06s linear;
+    }
+
+    .scrub-center-zoom {
+      transform: scale(calc(0.86 + var(--reel-scrub) * 0.24))
+        rotateZ(calc((var(--reel-scrub) - 0.5) * 20deg));
+      transition: transform 0.06s linear;
+    }
+
+    /* Scroll Entrance Animations */
+    .anim-target {
+      opacity: 0;
+      transition:
+        opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .anim-target.is-visible {
+      opacity: 1;
+    }
+
+    .anim-fade-in { opacity: 0; }
+    .anim-fade-in.is-visible { animation: animFadeIn 0.78s ease forwards; }
+
+    .anim-slide-up { transform: translateY(36px); }
+    .anim-slide-up.is-visible { animation: animSlideUp 0.78s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+    .anim-zoom-in { transform: scale(0.84); }
+    .anim-zoom-in.is-visible { animation: animZoomIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+    .anim-slide-left { transform: translateX(42px); }
+    .anim-slide-left.is-visible { animation: animSlideLeft 0.78s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+    .anim-slide-right { transform: translateX(-42px); }
+    .anim-slide-right.is-visible { animation: animSlideRight 0.78s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+    .anim-swivel-3d { transform: rotate3d(1, 1, 0, 28deg) scale(0.92); }
+    .anim-swivel-3d.is-visible { animation: animSwivel3D 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+    .anim-elastic-pop { transform: scale(0.76); }
+    .anim-elastic-pop.is-visible { animation: animElasticPop 0.82s cubic-bezier(0.34, 1.56, 0.64, 1) forwards; }
+
+    @keyframes cubeFloatSpin {
+      0%, 100% { transform: rotateX(14deg) rotateY(-20deg) rotateZ(0deg); }
+      50% { transform: rotateX(26deg) rotateY(14deg) rotateZ(5deg); }
+    }
+
+    @keyframes cubeLoaderSpin {
+      0% { transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg); }
+      100% { transform: rotateX(360deg) rotateY(720deg) rotateZ(360deg); }
+    }
+
+    @keyframes animFadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes animSlideUp {
+      from { opacity: 0; transform: translateY(36px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes animZoomIn {
+      0% { opacity: 0; transform: scale(0.84); }
+      70% { opacity: 1; transform: scale(1.03); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes animSlideLeft {
+      from { opacity: 0; transform: translateX(42px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes animSlideRight {
+      from { opacity: 0; transform: translateX(-42px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes animSwivel3D {
+      from { opacity: 0; transform: rotate3d(1, 1, 0, 28deg) scale(0.92); }
+      to { opacity: 1; transform: rotate3d(0, 0, 0, 0deg) scale(1); }
+    }
+
+    @keyframes animElasticPop {
+      0% { opacity: 0; transform: scale(0.76); }
+      65% { opacity: 1; transform: scale(1.04); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes shapeDrift {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(8deg); }
+    }
+
+    .shape-drift-a { animation: shapeDrift 5.2s ease-in-out infinite; }
+    .shape-drift-b { animation: shapeDrift 6.4s ease-in-out 1.2s infinite reverse; }
+
+    /* Sticky Pinned Horizontal Scroll Track (Left-to-Right Motion on Vertical Scroll) */
+    .sticky-track-stage {
+      position: sticky;
+      top: 4.5rem;
+      height: calc(100vh - 4.5rem);
+      min-height: 500px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .horizontal-glide-row {
+      display: flex;
+      align-items: stretch;
+      gap: 1.5rem;
+      width: max-content;
+      will-change: transform;
+    }
+
+    /* Quick Fiverr / Contact Modal */
+    #hire-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 95;
+      background: rgba(20, 21, 24, 0.56);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+
+    #hire-modal.open {
+      display: flex;
+    }
+
+    #toast-box {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      z-index: 90;
+      background: var(--inkdeep);
+      color: var(--ivory);
+      border: 2px solid var(--citrus);
+      padding: 0.75rem 1.25rem;
+      border-radius: 9999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      box-shadow: 0 18px 36px rgba(20, 21, 24, 0.25);
+      transform: translateY(20px);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    #toast-box.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .anim-target {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .sticky-track-stage {
+        position: relative;
+        top: auto;
+        height: auto;
+        min-height: 0;
+      }
+      .horizontal-glide-row {
+        flex-wrap: wrap;
+        width: 100%;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="vivid-backdrop">
+
+  <!-- PRELOADER -->
+  <div id="preloader" aria-hidden="false">
+    <div class="cube-3d-wrap">
+      <div class="cube-3d spin-fast">
+        <div class="cube-face face-front">AA</div>
+        <div class="cube-face face-back">WEB</div>
+        <div class="cube-face face-right">ART</div>
+        <div class="cube-face face-left">DATA</div>
+        <div class="cube-face face-top">★</div>
+        <div class="cube-face face-bottom">◆</div>
+      </div>
+    </div>
+    <p class="font-serif italic text-2xl sm:text-3xl mt-6 text-ivory">Aaliyan Awan</p>
+    <p class="text-xs tracking-[0.24em] uppercase text-citrus mt-1">Playful Digital Portfolio</p>
+    <button
+      id="enter-now-btn"
+      type="button"
+      class="magnetic-btn mt-6 rounded-full bg-coralpop hover:bg-tangerine text-inkdeep font-extrabold text-xs px-6 py-2.5 cursor-pointer"
+    >
+      Enter Portfolio
+    </button>
+  </div>
+
+  <!-- Top Multi-Color Stripe -->
+  <div class="rainbow-stripe w-full"></div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-ivory/90 border-b border-inkdeep/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#hero" class="magnetic-pill flex items-center gap-3 group rounded-full px-2 py-1">
+        <div class="cube-3d-wrap sm">
+          <div class="cube-3d">
+            <div class="cube-face face-front">A</div>
+            <div class="cube-face face-back">W</div>
+            <div class="cube-face face-right">A</div>
+            <div class="cube-face face-left">N</div>
+            <div class="cube-face face-top">★</div>
+            <div class="cube-face face-bottom">●</div>
+          </div>
+        </div>
+        <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-inkdeep">
+          Aaliyan Awan
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-2 text-sm font-bold text-inkdeep/80">
+        <a href="#about" class="magnetic-pill rounded-full px-3.5 py-1.5 hover:bg-citrus/60 hover:text-inkdeep transition-colors">About</a>
+        <a href="#kinetic-stage" class="magnetic-pill rounded-full px-3.5 py-1.5 hover:bg-mintpop/60 hover:text-inkdeep transition-colors">Motion Stage</a>
+        <a href="#services" class="magnetic-pill rounded-full px-3.5 py-1.5 hover:bg-tangerine/50 hover:text-inkdeep transition-colors">Services</a>
+        <a href="#projects" class="magnetic-pill rounded-full px-3.5 py-1.5 hover:bg-coralpop/35 hover:text-inkdeep transition-colors">Projects</a>
+        <a href="#contact" class="magnetic-pill rounded-full px-3.5 py-1.5 hover:bg-cobaltpop/15 hover:text-cobaltpop transition-colors">Contact</a>
+      </nav>
+
+      <button
+        id="hire-magnetic-btn"
+        type="button"
+        class="magnetic-btn rounded-full bg-coralpop hover:bg-cobaltpop hover:text-ivory text-inkdeep text-xs sm:text-sm font-extrabold px-5 py-2.5 cursor-pointer border border-inkdeep/15"
+      >
+        Hire
+      </button>
+    </div>
+  </header>
+
+  <!-- QUICK FIVERR / CONTACT MODAL -->
+  <div id="hire-modal" role="dialog" aria-modal="true" aria-labelledby="hire-modal-title">
+    <div class="play-card-3d w-full max-w-md rounded-3xl bg-ivory border-2 border-inkdeep/15 p-6 sm:p-7 space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="inline-block rounded-full bg-citrus px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-inkdeep">
+            Quick Connect
+          </span>
+          <h2 id="hire-modal-title" class="font-display font-bold text-2xl text-inkdeep mt-2">
+            Work with Aaliyan Awan
+          </h2>
+        </div>
+        <button
+          id="close-hire-modal"
+          type="button"
+          aria-label="Close modal"
+          class="magnetic-pill w-9 h-9 rounded-full bg-softband hover:bg-coralpop hover:text-inkdeep font-extrabold text-sm cursor-pointer border border-inkdeep/15"
+        >
+          ✕
+        </button>
+      </div>
+
+      <p class="text-sm text-inkdeep/80 leading-relaxed">
+        Reach out directly via Fiverr, email, or phone for web development, AI integration, design, video editing, bilingual content, marketing, or data tasks.
+      </p>
+
+      <div class="space-y-3 text-sm">
+        <a
+          href="https://www.fiverr.com/aaliyan_awan"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="magnetic-btn w-full justify-between rounded-2xl bg-mintpop hover:bg-citrus text-inkdeep font-extrabold px-4 py-3 border border-inkdeep/15"
+        >
+          <span>Fiverr Profile (@aaliyan_awan)</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a
+          href="mailto:aaliyanawan.56@gmail.com"
+          class="magnetic-btn w-full justify-between rounded-2xl bg-tangerine/40 hover:bg-tangerine text-inkdeep font-bold px-4 py-3 border border-inkdeep/15"
+        >
+          <span>aaliyanawan.56@gmail.com</span>
+          <span aria-hidden="true">✉</span>
+        </a>
+        <a
+          href="tel:+923252274074"
+          class="magnetic-btn w-full justify-between rounded-2xl bg-softband hover:bg-citrus text-inkdeep font-bold px-4 py-3 border border-inkdeep/15"
+        >
+          <span>+92 325 2274074</span>
+          <span aria-hidden="true">☎</span>
+        </a>
+      </div>
+
+      <div class="pt-1 flex items-center justify-between gap-3">
+        <a
+          href="#contact"
+          id="modal-jump-contact"
+          class="text-xs font-extrabold uppercase tracking-wider text-cobaltpop hover:underline"
+        >
+          Go to full contact form →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION WITH KINETIC TYPOGRAPHY, STICKERS & COLOR BLOCKS -->
+    <section id="hero" class="max-w-7xl mx-auto px-5 sm:px-8 pt-12 pb-16 sm:pt-18 sm:pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center stage-3d">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="anim-target anim-fade-in inline-flex items-center gap-2 rounded-full bg-citrus/70 border border-inkdeep/15 px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.2em] text-inkdeep">
+              <span class="w-2.5 h-2.5 rounded-full bg-coralpop"></span>
+              <span>Digital Creator &amp; Freelancer</span>
+            </div>
+            <span class="sticker-badge scrub-sticker rounded-full bg-cobaltpop text-ivory text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1.5">
+              ✦ Live Motion
+            </span>
+          </div>
+
+          <h1 id="hero-kinetic-title" class="font-display font-extrabold text-4xl sm:text-6xl lg:text-[4.35rem] leading-[1.03] tracking-tight text-inkdeep">
+            <span class="kinetic-word text-inkdeep">Let’s</span>
+            <span class="kinetic-word text-coralpop">build</span>
+            <span class="kinetic-word text-inkdeep">something</span>
+            <span class="kinetic-word font-serif italic text-cobaltpop">sharp</span>
+            <span class="kinetic-word text-inkdeep">together.</span>
+          </h1>
+
+          <p class="anim-target anim-slide-up text-base sm:text-lg text-inkdeep/80 leading-relaxed max-w-2xl">
+            Playful, responsive digital craft across website development, AI integration, graphic design, video editing, English &amp; Urdu content creation, digital marketing, and structured data entry, formatting, and analysis.
+          </p>
+
+          <div class="anim-target anim-elastic-pop flex flex-wrap items-center gap-3.5 pt-2">
+            <a
+              href="#projects"
+              class="magnetic-btn rounded-full bg-coralpop hover:bg-tangerine text-inkdeep font-extrabold text-sm px-6 py-3.5 border border-inkdeep/15"
+            >
+              Selected Projects
+            </a>
+            <a
+              href="#services"
+              class="magnetic-btn rounded-full bg-mintpop hover:bg-citrus text-inkdeep font-extrabold text-sm px-6 py-3.5 border border-inkdeep/15"
+            >
+              What I Deliver
+            </a>
+            <span class="sticker-badge spin-badge-slow rounded-full bg-citrus text-inkdeep text-xs font-extrabold px-3.5 py-2">
+              EN · UR
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Playful 3D & Color Cluster -->
+        <div class="lg:col-span-5 flex items-center justify-center py-4">
+          <div id="hero-tilt-card" class="play-card-3d relative w-72 h-72 sm:w-80 sm:h-80 rounded-[2.5rem] bg-softband border-2 border-inkdeep/15 flex items-center justify-center">
+            <div class="w-11 h-11 rounded-2xl bg-coralpop border border-inkdeep/15 absolute top-5 left-5 shape-drift-a"></div>
+            <div class="w-10 h-10 rounded-full bg-tangerine border border-inkdeep/15 absolute top-6 right-6 shape-drift-b"></div>
+            <div class="w-12 h-12 rounded-2xl bg-citrus border border-inkdeep/15 absolute bottom-6 left-6 shape-drift-b"></div>
+            <div class="w-11 h-11 rounded-full bg-mintpop border border-inkdeep/15 absolute bottom-5 right-5 shape-drift-a"></div>
+            <div class="w-8 h-8 rounded-lg bg-cobaltpop border border-inkdeep/15 absolute top-1/2 -right-3.5 shape-drift-a"></div>
+            <div class="w-7 h-7 rounded-full bg-violetpop border border-inkdeep/15 absolute top-1/2 -left-3.5 shape-drift-b"></div>
+
+            <div class="cube-3d-wrap">
+              <div class="cube-3d">
+                <div class="cube-face face-front">WEB</div>
+                <div class="cube-face face-back">DATA</div>
+                <div class="cube-face face-right">ART</div>
+                <div class="cube-face face-left">COPY</div>
+                <div class="cube-face face-top">AI</div>
+                <div class="cube-face face-bottom">EDIT</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTINUOUS SCROLL-SCRUBBED KINETIC MARQUEE RIBBON -->
+    <div aria-hidden="true" class="py-5 border-y border-inkdeep/10 bg-softband/80 overflow-hidden space-y-2.5">
+      <div class="scrub-marquee-wrap">
+        <div class="marquee-track gap-4 text-xs sm:text-sm font-extrabold uppercase tracking-[0.2em]">
+          <span class="rounded-full bg-coralpop/30 border border-inkdeep/15 px-4 py-1.5 text-inkdeep">Website Development</span>
+          <span class="rounded-full bg-tangerine/40 border border-inkdeep/15 px-4 py-1.5 text-inkdeep">AI Integration</span>
+          <span class="rounded-full bg-citrus border border-inkdeep/15 px-4 py-1.5 text-inkdeep">Graphic Design</span>
+          <span class="rounded-full bg-mintpop/45 border border-inkdeep/15 px-4 py-1.5 text-inkdeep">Video Editing</span>
+          <span class="rounded-full bg-cobaltpop/15 border border-inkdeep/15 px-4 py-1.5 text-cobaltpop">English &amp; Urdu Content</span>
+          <span class="rounded-full bg-violetpop/20 border border-inkdeep/15 px-4 py-1.5 text-inkdeep">Digital Marketing</span>
+          <span class="rounded-full bg-coralpop/30 border border-inkdeep/15 px-4 py-1.5 text-inkdeep">Website Development</span>
+          <span class="rounded-full bg-tangerine/40 border border-inkdeep/15 px-4 py-1.5 text-inkdeep">AI Integration</span>
+          <span class="rounded-full bg-citrus border border-inkdeep/15 px-4 py-1.5 text-inkdeep">Graphic Design</span>
+          <span class="rounded-full bg-mintpop/45 border border-inkdeep/15 px-4 py-1.5 text-inkdeep">Video Editing</span>
+          <span class="rounded-full bg-cobaltpop/15 border border-inkdeep/15 px-4 py-1.5 text-cobaltpop">English &amp; Urdu Content</span>
+          <span class="rounded-full bg-violetpop/20 border border-inkdeep/15 px-4 py-1.5 text-inkdeep">Digital Marketing</span>
+        </div>
+      </div>
+      <div class="scrub-marquee-wrap alt">
+        <div class="marquee-track reverse gap-4 text-xs font-extrabold uppercase tracking-[0.2em]">
+          <span class="rounded-full bg-mintpop/40 border border-inkdeep/15 px-4 py-1 text-inkdeep">Data Entry &amp; Formatting</span>
+          <span class="rounded-full bg-citrus/80 border border-inkdeep/15 px-4 py-1 text-inkdeep">Data Analysis</span>
+          <span class="rounded-full bg-coralpop/25 border border-inkdeep/15 px-4 py-1 text-inkdeep">Kinetic Interfaces</span>
+          <span class="rounded-full bg-tangerine/35 border border-inkdeep/15 px-4 py-1 text-inkdeep">Brand Visuals</span>
+          <span class="rounded-full bg-violetpop/20 border border-inkdeep/15 px-4 py-1 text-inkdeep">Fiverr Ready</span>
+          <span class="rounded-full bg-mintpop/40 border border-inkdeep/15 px-4 py-1 text-inkdeep">Data Entry &amp; Formatting</span>
+          <span class="rounded-full bg-citrus/80 border border-inkdeep/15 px-4 py-1 text-inkdeep">Data Analysis</span>
+          <span class="rounded-full bg-coralpop/25 border border-inkdeep/15 px-4 py-1 text-inkdeep">Kinetic Interfaces</span>
+          <span class="rounded-full bg-tangerine/35 border border-inkdeep/15 px-4 py-1 text-inkdeep">Brand Visuals</span>
+          <span class="rounded-full bg-violetpop/20 border border-inkdeep/15 px-4 py-1 text-inkdeep">Fiverr Ready</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT SECTION WITH VIBRANT BAND -->
+    <section id="about" class="band-coral-wash border-b border-inkdeep/10 py-20 sm:py-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center stage-3d">
+        <div class="lg:col-span-5 flex flex-col items-center justify-center">
+          <div class="anim-target anim-swivel-3d play-card-3d p-8 rounded-[2.2rem] bg-ivory border-2 border-inkdeep/15 flex flex-col items-center text-center">
+            <div class="cube-3d-wrap lg">
+              <div class="cube-3d">
+                <div class="cube-face face-front text-base">CREATE</div>
+                <div class="cube-face face-back text-base">ORGANIZE</div>
+                <div class="cube-face face-right text-base">DESIGN</div>
+                <div class="cube-face face-left text-base">LAUNCH</div>
+                <div class="cube-face face-top text-sm">CONTENT</div>
+                <div class="cube-face face-bottom text-sm">DATA</div>
+              </div>
+            </div>
+            <p class="mt-6 font-serif italic text-xl text-inkdeep">Versatile Digital Craft</p>
+            <p class="text-xs text-inkdeep/75 mt-1 max-w-xs">
+              Blending expressive visuals, bilingual copy, smart web tools, and tidy data workflows.
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-5">
+          <div class="flex items-center gap-3">
+            <p class="anim-target anim-slide-right text-xs font-extrabold uppercase tracking-[0.22em] text-cobaltpop">
+              About Aaliyan Awan
+            </p>
+            <span class="sticker-badge scrub-sticker rounded-full bg-tangerine text-inkdeep text-[11px] font-extrabold px-3 py-1">
+              ✦ Multi-Craft
+            </span>
+          </div>
+          <h2 class="anim-target anim-zoom-in font-display font-bold text-3xl sm:text-4xl tracking-tight text-inkdeep">
+            Bright ideas turned into clean digital work.
+          </h2>
+          <p class="anim-target anim-fade-in text-base text-inkdeep/85 leading-relaxed">
+            I’m <strong>Aaliyan Awan</strong>, a multi-disciplinary Digital Creator and Freelancer crafting standout work for Fiverr clients. My toolkit covers website development, AI integration, graphic design, video editing, content creation in <strong>English &amp; Urdu</strong>, digital marketing, and structured data entry, data formatting, and data analysis.
+          </p>
+          <p class="anim-target anim-slide-up text-base text-inkdeep/80 leading-relaxed">
+            From snappy web pages and bold visuals to edited videos, clear bilingual writing, promotional support, and organized datasets, every deliverable is designed to feel lively, clear, and ready to ship.
+          </p>
+
+          <div class="anim-target anim-elastic-pop pt-3 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="play-card-3d rounded-2xl bg-coralpop/20 border border-inkdeep/15 p-4">
+              <p class="font-display font-bold text-sm text-inkdeep">Web, AI &amp; Visuals</p>
+              <p class="text-xs text-inkdeep/80 mt-1">Websites, AI integration, graphics &amp; video</p>
+            </div>
+            <div class="play-card-3d rounded-2xl bg-citrus/70 border border-inkdeep/15 p-4">
+              <p class="font-display font-bold text-sm text-inkdeep">Copy &amp; Marketing</p>
+              <p class="text-xs text-inkdeep/80 mt-1">English &amp; Urdu content, digital marketing</p>
+            </div>
+            <div class="play-card-3d rounded-2xl bg-mintpop/35 border border-inkdeep/15 p-4">
+              <p class="font-display font-bold text-sm text-inkdeep">Data Precision</p>
+              <p class="text-xs text-inkdeep/80 mt-1">Data entry, formatting &amp; data analysis</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SCROLL-SCRUBBED KINETIC MOTION STAGE & BURST PLAYGROUND -->
+    <section id="kinetic-stage" class="max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center stage-3d">
+        <div class="lg:col-span-5 space-y-4">
+          <p class="anim-target anim-slide-right text-xs font-extrabold uppercase tracking-[0.22em] text-coralpop">
+            Interactive Kinetic Stage
+          </p>
+          <h2 class="anim-target anim-zoom-in font-display font-bold text-3xl sm:text-4xl tracking-tight text-inkdeep">
+            Click, drag, and scroll to trigger live motion physics.
+          </h2>
+          <p class="anim-target anim-fade-in text-sm sm:text-base text-inkdeep/80 leading-relaxed">
+            Drag across the stage or click anywhere inside to launch multi-color kinetic bursts, spring-tethered nodes, and scroll-scrubbed ribbons.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button
+              id="trigger-burst-btn"
+              type="button"
+              class="magnetic-btn rounded-full bg-cobaltpop hover:bg-coralpop text-ivory hover:text-inkdeep font-extrabold text-xs px-5 py-3 cursor-pointer border border-inkdeep/15"
+            >
+              Launch Motion Burst
+            </button>
+            <button
+              id="reset-stage-btn"
+              type="button"
+              class="magnetic-pill rounded-full bg-citrus hover:bg-tangerine text-inkdeep font-extrabold text-xs px-4 py-3 cursor-pointer border border-inkdeep/15"
+            >
+              Reset Stage
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div id="motion-stage-box" class="kinetic-stage-box p-6 sm:p-8 min-h-[350px] flex flex-col justify-between cursor-crosshair">
+            <canvas id="motion-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+
+            <div class="relative z-10 scrub-ribbon-left flex flex-wrap items-center gap-2.5 pointer-events-none">
+              <span class="rounded-full bg-coralpop text-inkdeep font-extrabold text-xs px-4 py-1.5 border border-inkdeep/15">
+                DESIGN IN MOTION
+              </span>
+              <span class="rounded-full bg-citrus text-inkdeep font-extrabold text-xs px-4 py-1.5 border border-inkdeep/15">
+                WEB &amp; AI
+              </span>
+              <span class="rounded-full bg-mintpop text-inkdeep font-extrabold text-xs px-4 py-1.5 border border-inkdeep/15">
+                EN · UR COPY
+              </span>
+            </div>
+
+            <div class="relative z-10 my-6 flex items-center justify-center scrub-center-zoom pointer-events-none">
+              <div class="cube-3d-wrap">
+                <div class="cube-3d">
+                  <div class="cube-face face-front">POP</div>
+                  <div class="cube-face face-back">FLOW</div>
+                  <div class="cube-face face-right">3D</div>
+                  <div class="cube-face face-left">BOLD</div>
+                  <div class="cube-face face-top">★</div>
+                  <div class="cube-face face-bottom">◆</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative z-10 scrub-ribbon-right flex flex-wrap items-center justify-between gap-2.5 pointer-events-none">
+              <span class="rounded-full bg-ivory/90 text-inkdeep font-bold text-[11px] px-3 py-1 border border-inkdeep/15">
+                Click or drag anywhere on stage
+              </span>
+              <div class="flex flex-wrap gap-2">
+                <span class="rounded-full bg-cobaltpop text-ivory font-extrabold text-xs px-3.5 py-1.5 border border-inkdeep/15">
+                  VIDEO &amp; MARKETING
+                </span>
+                <span class="rounded-full bg-tangerine text-inkdeep font-extrabold text-xs px-3.5 py-1.5 border border-inkdeep/15">
+                  DATA &amp; ANALYSIS
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PINNED HORIZONTAL SCROLL (LEFT-TO-RIGHT ON VERTICAL SCROLL): SERVICES -->
+    <section id="services" data-horizontal-section class="relative h-[220vh] band-mint-violet border-y border-inkdeep/10">
+      <div class="sticky-track-stage">
+        <div class="max-w-7xl w-full mx-auto px-5 sm:px-8 mb-6 flex items-center justify-between gap-4">
+          <div class="flex items-center gap-3">
+            <div class="cube-3d-wrap sm">
+              <div class="cube-3d">
+                <div class="cube-face face-front">S</div>
+                <div class="cube-face face-back">V</div>
+                <div class="cube-face face-right">C</div>
+                <div class="cube-face face-left">★</div>
+                <div class="cube-face face-top">◆</div>
+                <div class="cube-face face-bottom">●</div>
+              </div>
+            </div>
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-[0.22em] text-cobaltpop">Fiverr Services</p>
+              <h2 class="font-display font-bold text-2xl sm:text-4xl tracking-tight text-inkdeep">
+                What I Deliver on Fiverr
+              </h2>
+            </div>
+          </div>
+          <span class="hidden sm:inline-flex sticker-badge scrub-sticker rounded-full bg-citrus text-inkdeep text-xs font-extrabold px-4 py-1.5">
+            ✦ Scroll to Glide
+          </span>
+        </div>
+
+        <div class="w-full overflow-hidden">
+          <div id="services-glide-row" class="horizontal-glide-row px-5 sm:px-8">
+            <div class="play-card-3d w-[82vw] sm:w-[340px] shrink-0 rounded-3xl bg-coralpop/20 border-2 border-inkdeep/15 p-6">
+              <h3 class="font-display font-bold text-xl text-inkdeep">Web Development</h3>
+              <p class="text-sm text-inkdeep/80 mt-2.5 leading-relaxed">
+                Responsive websites, crisp landing pages, and interactive web builds structured for fast loading and smooth interaction.
+              </p>
+            </div>
+
+            <div class="play-card-3d w-[82vw] sm:w-[340px] shrink-0 rounded-3xl bg-violetpop/15 border-2 border-inkdeep/15 p-6">
+              <h3 class="font-display font-bold text-xl text-inkdeep">AI Integration</h3>
+              <p class="text-sm text-inkdeep/80 mt-2.5 leading-relaxed">
+                Smart AI tools, assistants, and automated workflows integrated cleanly into websites and everyday digital tasks.
+              </p>
+            </div>
+
+            <div class="play-card-3d w-[82vw] sm:w-[340px] shrink-0 rounded-3xl bg-tangerine/30 border-2 border-inkdeep/15 p-6">
+              <h3 class="font-display font-bold text-xl text-inkdeep">Graphic Design</h3>
+              <p class="text-sm text-inkdeep/80 mt-2.5 leading-relaxed">
+                Eye-catching visuals, social media posts, banners, and layouts crafted with lively color and clear hierarchy.
+              </p>
+            </div>
+
+            <div class="play-card-3d w-[82vw] sm:w-[340px] shrink-0 rounded-3xl bg-cobaltpop/15 border-2 border-inkdeep/15 p-6">
+              <h3 class="font-display font-bold text-xl text-inkdeep">Video Editing</h3>
+              <p class="text-sm text-inkdeep/80 mt-2.5 leading-relaxed">
+                Dynamic cuts, smooth transitions, captions, and energetic pacing for short-form and digital videos.
+              </p>
+            </div>
+
+            <div class="play-card-3d w-[82vw] sm:w-[340px] shrink-0 rounded-3xl bg-citrus/75 border-2 border-inkdeep/15 p-6">
+              <h3 class="font-display font-bold text-xl text-inkdeep">Content Creation in English &amp; Urdu</h3>
+              <p class="text-sm text-inkdeep/80 mt-2.5 leading-relaxed">
+                Engaging writing, scripts, and digital copy created in English and Urdu for brands, channels, and campaigns.
+              </p>
+            </div>
+
+            <div class="play-card-3d w-[82vw] sm:w-[340px] shrink-0 rounded-3xl bg-mintpop/35 border-2 border-inkdeep/15 p-6">
+              <h3 class="font-display font-bold text-xl text-inkdeep">Digital Marketing</h3>
+              <p class="text-sm text-inkdeep/80 mt-2.5 leading-relaxed">
+                Promotional assets, campaign messaging, and social media support designed to attract attention and grow reach.
+              </p>
+            </div>
+
+            <div class="play-card-3d w-[82vw] sm:w-[340px] shrink-0 rounded-3xl bg-tangerine/30 border-2 border-inkdeep/15 p-6">
+              <h3 class="font-display font-bold text-xl text-inkdeep">Data Entry &amp; Formatting</h3>
+              <p class="text-sm text-inkdeep/80 mt-2.5 leading-relaxed">
+                Accurate data entry, spreadsheet cleaning, consistency checks, and crisp formatting for ready-to-use tables.
+              </p>
+            </div>
+
+            <div class="play-card-3d w-[82vw] sm:w-[340px] shrink-0 rounded-3xl bg-mintpop/35 border-2 border-inkdeep/15 p-6">
+              <h3 class="font-display font-bold text-xl text-inkdeep">Data Analysis</h3>
+              <p class="text-sm text-inkdeep/80 mt-2.5 leading-relaxed">
+                Structured data organization, summaries, and clear trend breakdowns to support confident decisions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PINNED HORIZONTAL SCROLL (LEFT-TO-RIGHT ON VERTICAL SCROLL): SELECTED PROJECTS -->
+    <section id="projects" data-horizontal-section class="relative h-[220vh]">
+      <div class="sticky-track-stage">
+        <div class="max-w-7xl w-full mx-auto px-5 sm:px-8 mb-6 flex items-center justify-between gap-4">
+          <div class="flex items-center gap-3">
+            <div class="cube-3d-wrap sm">
+              <div class="cube-3d">
+                <div class="cube-face face-front">P</div>
+                <div class="cube-face face-back">R</div>
+                <div class="cube-face face-right">J</div>
+                <div class="cube-face face-left">★</div>
+                <div class="cube-face face-top">◆</div>
+                <div class="cube-face face-bottom">●</div>
+              </div>
+            </div>
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-[0.22em] text-coralpop">Portfolio Showcase</p>
+              <h2 class="font-display font-bold text-2xl sm:text-4xl tracking-tight text-inkdeep">
+                Selected Projects
+              </h2>
+            </div>
+          </div>
+          <span class="hidden sm:inline-flex sticker-badge spin-badge-slow rounded-full bg-mintpop text-inkdeep text-xs font-extrabold px-4 py-1.5">
+            ✦ 3 Live Builds
+          </span>
+        </div>
+
+        <div class="w-full overflow-hidden">
+          <div id="projects-glide-row" class="horizontal-glide-row px-5 sm:px-8">
+            <!-- Project 1: AgroVision AI Web Platform -->
+            <article class="anim-target anim-swivel-3d play-card-3d w-[86vw] sm:w-[440px] shrink-0 rounded-3xl bg-coralpop/15 border-2 border-inkdeep/15 p-7 flex flex-col justify-between">
+              <div>
+                <span class="inline-block rounded-full bg-coralpop/30 px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-inkdeep mb-3">
+                  Web Platform
+                </span>
+                <h3 class="font-display font-bold text-2xl text-inkdeep">AgroVision AI Web Platform</h3>
+                <p class="text-sm text-inkdeep/80 mt-3 leading-relaxed">
+                  Responsive web platform crafted for structured visual inspection workflows, clean layout hierarchy, and smooth browser usability.
+                </p>
+              </div>
+              <div class="mt-7 pt-4 border-t border-inkdeep/12 flex flex-col gap-2">
+                <a
+                  href="https://agrovision-a.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="magnetic-btn inline-flex items-center justify-between rounded-2xl bg-coralpop hover:bg-tangerine text-inkdeep font-extrabold text-xs px-4 py-3 border border-inkdeep/15"
+                >
+                  <span>Open AgroVision AI Web Platform</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <span class="text-xs text-inkdeep/70 break-all">https://agrovision-a.vercel.app/</span>
+              </div>
+            </article>
+
+            <!-- Project 2: AgroVision AI Mobile App -->
+            <article class="anim-target anim-zoom-in play-card-3d w-[86vw] sm:w-[440px] shrink-0 rounded-3xl bg-mintpop/25 border-2 border-inkdeep/15 p-7 flex flex-col justify-between">
+              <div>
+                <span class="inline-block rounded-full bg-mintpop/60 px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-inkdeep mb-3">
+                  Mobile App
+                </span>
+                <h3 class="font-display font-bold text-2xl text-inkdeep">AgroVision AI Mobile App</h3>
+                <p class="text-sm text-inkdeep/80 mt-3 leading-relaxed">
+                  Mobile app interface built for intuitive on-the-go navigation and clear screen flow across touch viewports.
+                </p>
+              </div>
+              <div class="mt-7 pt-4 border-t border-inkdeep/12 flex flex-col gap-2">
+                <a
+                  href="https://agrovision-ai-app-delta.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="magnetic-btn inline-flex items-center justify-between rounded-2xl bg-mintpop hover:bg-citrus text-inkdeep font-extrabold text-xs px-4 py-3 border border-inkdeep/15"
+                >
+                  <span>Open AgroVision AI Mobile App</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <span class="text-xs text-inkdeep/70 break-all">https://agrovision-ai-app-delta.vercel.app/</span>
+              </div>
+            </article>
+
+            <!-- Project 3: Bite Hub -->
+            <article class="anim-target anim-slide-left play-card-3d w-[86vw] sm:w-[440px] shrink-0 rounded-3xl bg-citrus/60 border-2 border-inkdeep/15 p-7 flex flex-col justify-between">
+              <div>
+                <span class="inline-block rounded-full bg-tangerine/50 px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-inkdeep mb-3">
+                  Digital Experience
+                </span>
+                <h3 class="font-display font-bold text-2xl text-inkdeep">Bite Hub</h3>
+                <p class="text-sm text-inkdeep/80 mt-3 leading-relaxed">
+                  Vibrant digital showcase and menu experience designed to present offerings clearly with an inviting, responsive online presence.
+                </p>
+              </div>
+              <div class="mt-7 pt-4 border-t border-inkdeep/12 flex flex-col gap-2">
+                <a
+                  href="https://bithub-kappa.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="magnetic-btn inline-flex items-center justify-between rounded-2xl bg-tangerine hover:bg-coralpop text-inkdeep font-extrabold text-xs px-4 py-3 border border-inkdeep/15"
+                >
+                  <span>Open Bite Hub</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <span class="text-xs text-inkdeep/70 break-all">https://bithub-kappa.vercel.app/</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & FIVERR SECTION -->
+    <section id="contact" class="band-citrus-coral border-t border-inkdeep/10 py-20 sm:py-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start stage-3d">
+        <div class="lg:col-span-6 space-y-6">
+          <div class="flex items-center gap-3">
+            <p class="anim-target anim-slide-right text-xs font-extrabold uppercase tracking-[0.22em] text-cobaltpop">
+              Contact &amp; Fiverr
+            </p>
+            <span class="sticker-badge scrub-sticker rounded-full bg-mintpop text-inkdeep text-[11px] font-extrabold px-3 py-1">
+              ✦ Available
+            </span>
+          </div>
+          <h2 class="anim-target anim-zoom-in font-display font-bold text-3xl sm:text-4xl tracking-tight text-inkdeep">
+            Let’s build something sharp together.
+          </h2>
+          <p class="anim-target anim-fade-in text-sm sm:text-base text-inkdeep/80 leading-relaxed">
+            Reach out via email, phone, or Fiverr with your project brief, deliverables, and timeline.
+          </p>
+
+          <div class="anim-target anim-slide-up divide-y divide-inkdeep/12 border-y border-inkdeep/12 text-sm">
+            <div class="py-4">
+              <span class="block text-xs font-bold uppercase tracking-wider text-inkdeep/65">Email</span>
+              <a href="mailto:aaliyanawan.56@gmail.com" class="font-extrabold text-inkdeep hover:text-coralpop transition-colors">
+                aaliyanawan.56@gmail.com
+              </a>
+            </div>
+
+            <div class="py-4">
+              <span class="block text-xs font-bold uppercase tracking-wider text-inkdeep/65">Phone Number</span>
+              <a href="tel:+923101342320" class="font-extrabold text-inkdeep hover:text-cobaltpop transition-colors">
+                +92 3101342320
+              </a>
+            </div>
+
+            <div class="py-4">
+              <span class="block text-xs font-bold uppercase tracking-wider text-inkdeep/65">Fiverr Profile</span>
+              <a
+                href="https://www.fiverr.com/aaliyan_awan"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-extrabold text-inkdeep hover:text-cobaltpop underline decoration-coralpop decoration-2 underline-offset-4 break-all"
+              >
+                https://www.fiverr.com/aaliyan_awan
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Message Form -->
+        <div class="lg:col-span-6 anim-target anim-swivel-3d play-card-3d rounded-3xl bg-ivory border-2 border-inkdeep/15 p-6 sm:p-8">
+          <h3 class="font-display font-bold text-xl text-inkdeep">Send a Project Note</h3>
+          <p class="text-xs sm:text-sm text-inkdeep/75 mt-1 mb-6">
+            Share what you need—web development, AI integration, design, video editing, bilingual content, marketing, or data work.
+          </p>
+
+          <form id="contact-form" class="space-y-4" novalidate>
+            <div>
+              <label for="sender-name" class="block text-xs font-bold uppercase tracking-wider text-inkdeep/75 mb-1.5">
+                Name
+              </label>
+              <input
+                id="sender-name"
+                type="text"
+                required
+                placeholder="Your name"
+                class="w-full rounded-xl bg-softband border border-inkdeep/15 focus:border-coralpop px-4 py-2.5 text-sm text-inkdeep outline-none transition-colors"
+              />
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="sender-email" class="block text-xs font-bold uppercase tracking-wider text-inkdeep/75 mb-1.5">
+                  Email
+                </label>
+                <input
+                  id="sender-email"
+                  type="email"
+                  required
+                  placeholder="name@example.com"
+                  class="w-full rounded-xl bg-softband border border-inkdeep/15 focus:border-coralpop px-4 py-2.5 text-sm text-inkdeep outline-none transition-colors"
+                />
+              </div>
+
+              <div>
+                <label for="sender-topic" class="block text-xs font-bold uppercase tracking-wider text-inkdeep/75 mb-1.5">
+                  Service
+                </label>
+                <select
+                  id="sender-topic"
+                  class="w-full rounded-xl bg-softband border border-inkdeep/15 focus:border-coralpop px-4 py-2.5 text-sm text-inkdeep outline-none transition-colors"
+                >
+                  <option value="Web Development">Web Development</option>
+                  <option value="AI Integration">AI Integration</option>
+                  <option value="Graphic Design">Graphic Design</option>
+                  <option value="Video Editing">Video Editing</option>
+                  <option value="Content Creation in English & Urdu">Content Creation in English &amp; Urdu</option>
+                  <option value="Digital Marketing">Digital Marketing</option>
+                  <option value="Data Entry & Formatting">Data Entry &amp; Formatting</option>
+                  <option value="Data Analysis">Data Analysis</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="sender-message" class="block text-xs font-bold uppercase tracking-wider text-inkdeep/75 mb-1.5">
+                Message
+              </label>
+              <textarea
+                id="sender-message"
+                rows="4"
+                required
+                placeholder="Share your project details..."
+                class="w-full rounded-xl bg-softband border border-inkdeep/15 focus:border-coralpop px-4 py-2.5 text-sm text-inkdeep outline-none transition-colors resize-y"
+              ></textarea>
+            </div>
+
+            <div class="pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <span id="form-status" class="text-xs font-extrabold text-inkdeep"></span>
+              <button
+                type="submit"
+                class="magnetic-btn rounded-full bg-coralpop hover:bg-tangerine text-inkdeep text-sm font-extrabold px-6 py-3 cursor-pointer shrink-0 border border-inkdeep/15"
+              >
+                Send Message
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MULTI-COLUMN FOOTER WITH QUICK LINKS -->
+  <footer class="bg-ivory border-t border-inkdeep/12 pt-14 pb-10 px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-inkdeep/10 stage-3d">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="cube-3d-wrap sm">
+              <div class="cube-3d">
+                <div class="cube-face face-front">A</div>
+                <div class="cube-face face-back">W</div>
+                <div class="cube-face face-right">A</div>
+                <div class="cube-face face-left">N</div>
+                <div class="cube-face face-top">★</div>
+                <div class="cube-face face-bottom">◆</div>
+              </div>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-base text-inkdeep">Aaliyan Awan</p>
+              <p class="text-xs text-inkdeep/70">Digital Creator &amp; Freelancer</p>
+            </div>
+          </div>
+          <p class="text-xs text-inkdeep/75 leading-relaxed">
+            Let’s build something sharp together—web development, AI integration, graphic design, video editing, English &amp; Urdu content, digital marketing, and data solutions.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-display font-bold text-sm uppercase tracking-wider text-inkdeep mb-4">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm font-semibold text-inkdeep/80">
+            <li><a href="#hero" class="hover:text-coralpop transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-coralpop transition-colors">About</a></li>
+            <li><a href="#kinetic-stage" class="hover:text-cobaltpop transition-colors">Motion Stage</a></li>
+            <li><a href="#services" class="hover:text-tangerine transition-colors">What I Deliver</a></li>
+            <li><a href="#projects" class="hover:text-mintpop transition-colors">Selected Projects</a></li>
+            <li><a href="#contact" class="hover:text-coralpop transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-display font-bold text-sm uppercase tracking-wider text-inkdeep mb-4">What I Deliver</h3>
+          <ul class="space-y-2.5 text-sm text-inkdeep/80">
+            <li>Web Development &amp; AI Integration</li>
+            <li>Graphic Design &amp; Video Editing</li>
+            <li>Content Creation (English &amp; Urdu)</li>
+            <li>Digital Marketing</li>
+            <li>Data Entry, Formatting &amp; Analysis</li>
+          </ul>
+        </div>
+
+        <div class="space-y-3 text-sm text-inkdeep/80">
+          <h3 class="font-display font-bold text-sm uppercase tracking-wider text-inkdeep mb-4">Connect</h3>
+          <p class="break-all">
+            <span class="block text-xs font-bold text-inkdeep/60">Email</span>
+            <a href="mailto:aaliyanawan.56@gmail.com" class="hover:text-coralpop font-bold">aaliyanawan.56@gmail.com</a>
+          </p>
+          <p>
+            <span class="block text-xs font-bold text-inkdeep/60">Phone</span>
+            <a href="tel:+923101342320" class="hover:text-cobaltpop font-bold">+92 3101342320</a>
+          </p>
+          <p class="break-all">
+            <span class="block text-xs font-bold text-inkdeep/60">Fiverr</span>
+            <a href="https://www.fiverr.com/aaliyan_awan" target="_blank" rel="noopener noreferrer" class="hover:text-coralpop font-bold">
+              https://www.fiverr.com/aaliyan_awan
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-inkdeep/70">
+        <p>© <span id="year-now"></span> Aaliyan Awan. All rights reserved.</p>
+        <p>Let’s build something sharp together.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="rainbow-stripe w-full"></div>
+  <div id="toast-box" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const yearEl = document.getElementById('year-now');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      const preloader = document.getElementById('preloader');
+      const enterBtn = document.getElementById('enter-now-btn');
+      let preloaderClosed = false;
+
+      function hidePreloader() {
+        if (preloaderClosed || !preloader) return;
+        preloaderClosed = true;
+        preloader.classList.add('is-done');
+        preloader.setAttribute('aria-hidden', 'true');
+        setTimeout(function () {
+          preloader.style.display = 'none';
+        }, 800);
+      }
+
+      if (enterBtn) enterBtn.addEventListener('click', hidePreloader);
+      window.addEventListener('load', function () {
+        setTimeout(hidePreloader, 450);
+      });
+      setTimeout(hidePreloader, 1800);
+
+      const toastBox = document.getElementById('toast-box');
+      let toastTimer = null;
+
+      function notify(msg) {
+        if (!toastBox) return;
+        toastBox.textContent = msg;
+        toastBox.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastBox.classList.remove('show');
+        }, 2200);
+      }
+
+      // Quick Connect Modal for Magnetic "Hire" Button
+      const hireBtn = document.getElementById('hire-magnetic-btn');
+      const hireModal = document.getElementById('hire-modal');
+      const closeHireModalBtn = document.getElementById('close-hire-modal');
+      const modalJumpContact = document.getElementById('modal-jump-contact');
+
+      function openHireModal() {
+        if (!hireModal) return;
+        hireModal.classList.add('open');
+      }
+
+      function closeHireModal() {
+        if (!hireModal) return;
+        hireModal.classList.remove('open');
+      }
+
+      if (hireBtn) hireBtn.addEventListener('click', openHireModal);
+      if (closeHireModalBtn) closeHireModalBtn.addEventListener('click', closeHireModal);
+      if (modalJumpContact) modalJumpContact.addEventListener('click', closeHireModal);
+      if (hireModal) {
+        hireModal.addEventListener('click', function (e) {
+          if (e.target === hireModal) closeHireModal();
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeHireModal();
+      });
+
+      // Spring-Physics Magnetic Buttons & Nav Pills
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (!prefersReduced) {
+        document.querySelectorAll('.magnetic-btn, .magnetic-pill').forEach(function (el) {
+          const isHire = el.id === 'hire-magnetic-btn';
+          const pullStrength = isHire ? 0.42 : 0.25;
+          const maxPull = isHire ? 26 : 14;
+          const hoverScale = isHire ? 1.08 : 1.04;
+
+          let targetX = 0;
+          let targetY = 0;
+          let currentX = 0;
+          let currentY = 0;
+          let velX = 0;
+          let velY = 0;
+          let active = false;
+          let rafId = null;
+
+          function stepSpring() {
+            const stiffness = 0.22;
+            const damping = 0.72;
+            velX = (velX + (targetX - currentX) * stiffness) * damping;
+            velY = (velY + (targetY - currentY) * stiffness) * damping;
+            currentX += velX;
+            currentY += velY;
+
+            const scale = active ? hoverScale : 1;
+            el.style.transform =
+              'translate3d(' + currentX.toFixed(2) + 'px, ' + currentY.toFixed(2) + 'px, 0) scale(' + scale + ')';
+
+            if (
+              active ||
+              Math.abs(targetX - currentX) > 0.08 ||
+              Math.abs(targetY - currentY) > 0.08 ||
+              Math.abs(velX) > 0.08 ||
+              Math.abs(velY) > 0.08
+            ) {
+              rafId = window.requestAnimationFrame(stepSpring);
+            } else {
+              el.style.transform = '';
+              rafId = null;
+            }
+          }
+
+          function startSpring() {
+            if (!rafId) rafId = window.requestAnimationFrame(stepSpring);
+          }
+
+          el.addEventListener('mousemove', function (e) {
+            const rect = el.getBoundingClientRect();
+            const rawX = (e.clientX - (rect.left + rect.width / 2)) * pullStrength;
+            const rawY = (e.clientY - (rect.top + rect.height / 2)) * pullStrength;
+            targetX = Math.max(Math.min(rawX, maxPull), -maxPull);
+            targetY = Math.max(Math.min(rawY, maxPull), -maxPull);
+            active = true;
+            startSpring();
+          });
+
+          el.addEventListener('mouseenter', function () {
+            active = true;
+            startSpring();
+          });
+
+          el.addEventListener('mouseleave', function () {
+            active = false;
+            targetX = 0;
+            targetY = 0;
+            startSpring();
+          });
+        });
+
+        // 3D Card Tilt + Dynamic Shine
+        document.querySelectorAll('.play-card-3d').forEach(function (card) {
+          card.addEventListener('mousemove', function (e) {
+            const rect = card.getBoundingClientRect();
+            const px = ((e.clientX - rect.left) / rect.width) * 100;
+            const py = ((e.clientY - rect.top) / rect.height) * 100;
+            const nx = (e.clientX - rect.left) / rect.width - 0.5;
+            const ny = (e.clientY - rect.top) / rect.height - 0.5;
+            const rotY = nx * 13;
+            const rotX = -ny * 13;
+            card.style.setProperty('--shine-x', px.toFixed(1) + '%');
+            card.style.setProperty('--shine-y', py.toFixed(1) + '%');
+            card.style.transform =
+              'perspective(1000px) rotateX(' + rotX.toFixed(1) + 'deg) rotateY(' + rotY.toFixed(1) + 'deg) translateY(-6px) scale(1.02)';
+          });
+
+          card.addEventListener('mouseleave', function () {
+            card.style.transform = '';
+          });
+        });
+      }
+
+      // Kinetic Headline Velocity Tilt/Skew
+      const kineticWords = document.querySelectorAll('#hero-kinetic-title .kinetic-word');
+      let lastScrollY = window.scrollY || 0;
+      let scrollVelocity = 0;
+
+      // Live Canvas Multi-Color Blobs, Waves & Interactive Burst Particles
+      const motionCanvas = document.getElementById('motion-canvas');
+      const stageSection = document.getElementById('kinetic-stage');
+      const motionStageBox = document.getElementById('motion-stage-box');
+      const motionCtx = motionCanvas && motionCanvas.getContext ? motionCanvas.getContext('2d') : null;
+      let scrubProgress = 0.5;
+      let pointerPull = { x: 0.5, y: 0.5, active: false };
+      let burstParticles = [];
+
+      const paletteFills = [
+        'rgba(222, 114, 114, 0.85)',
+        'rgba(255, 202, 136, 0.90)',
+        'rgba(255, 246, 169, 0.95)',
+        'rgba(180, 228, 214, 0.90)',
+        'rgba(59, 107, 255, 0.78)',
+        'rgba(139, 92, 246, 0.78)'
+      ];
+
+      const blobs = [
+        { x: 0.15, y: 0.28, r: 17, fill: 'rgba(222, 114, 114, 0.45)', spd: 1.0 },
+        { x: 0.84, y: 0.24, r: 20, fill: 'rgba(255, 202, 136, 0.52)', spd: 1.3 },
+        { x: 0.78, y: 0.76, r: 18, fill: 'rgba(180, 228, 214, 0.52)', spd: 0.9 },
+        { x: 0.22, y: 0.78, r: 19, fill: 'rgba(59, 107, 255, 0.28)', spd: 1.15 },
+        { x: 0.50, y: 0.16, r: 14, fill: 'rgba(255, 246, 169, 0.78)', spd: 1.4 },
+        { x: 0.62, y: 0.82, r: 15, fill: 'rgba(139, 92, 246, 0.30)', spd: 1.05 }
+      ];
+
+      function spawnBurst(px, py, count) {
+        const total = count || 22;
+        for (let i = 0; i < total; i++) {
+          const angle = (Math.PI * 2 * i) / total + (Math.random() - 0.5) * 0.4;
+          const speed = 1.8 + Math.random() * 4.5;
+          burstParticles.push({
+            x: px,
+            y: py,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            size: 5 + Math.random() * 8,
+            color: paletteFills[i % paletteFills.length],
+            alpha: 1,
+            shape: i % 3
+          });
+        }
+      }
+
+      if (motionStageBox) {
+        motionStageBox.addEventListener('pointerdown', function (e) {
+          const rect = motionStageBox.getBoundingClientRect();
+          const px = e.clientX - rect.left;
+          const py = e.clientY - rect.top;
+          pointerPull = { x: px / Math.max(rect.width, 1), y: py / Math.max(rect.height, 1), active: true };
+          spawnBurst(px, py, 24);
+        });
+
+        motionStageBox.addEventListener('pointermove', function (e) {
+          const rect = motionStageBox.getBoundingClientRect();
+          const px = e.clientX - rect.left;
+          const py = e.clientY - rect.top;
+          pointerPull = { x: px / Math.max(rect.width, 1), y: py / Math.max(rect.height, 1), active: true };
+          if (e.buttons === 1 && Math.random() < 0.45) {
+            spawnBurst(px, py, 6);
+          }
+        });
+
+        motionStageBox.addEventListener('pointerleave', function () {
+          pointerPull.active = false;
+        });
+      }
+
+      const burstBtn = document.getElementById('trigger-burst-btn');
+      const resetStageBtn = document.getElementById('reset-stage-btn');
+
+      if (burstBtn) {
+        burstBtn.addEventListener('click', function () {
+          if (!motionStageBox) return;
+          const w = motionStageBox.clientWidth || 400;
+          const h = motionStageBox.clientHeight || 320;
+          spawnBurst(w * 0.5, h * 0.5, 32);
+          notify('Motion burst launched');
+        });
+      }
+
+      if (resetStageBtn) {
+        resetStageBtn.addEventListener('click', function () {
+          burstParticles = [];
+          pointerPull = { x: 0.5, y: 0.5, active: false };
+          notify('Stage reset');
+        });
+      }
+
+      function resizeMotionCanvas() {
+        if (!motionCanvas || !motionCanvas.parentElement) return;
+        const rect = motionCanvas.parentElement.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        motionCanvas.width = Math.max(1, Math.floor(rect.width * dpr));
+        motionCanvas.height = Math.max(1, Math.floor(rect.height * dpr));
+        if (motionCtx) motionCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function renderMotionCanvas(now) {
+        if (motionCtx && motionCanvas && motionCanvas.parentElement) {
+          const w = motionCanvas.parentElement.clientWidth;
+          const h = motionCanvas.parentElement.clientHeight;
+          motionCtx.clearRect(0, 0, w, h);
+
+          motionCtx.beginPath();
+          const baseY = h * (0.52 + (scrubProgress - 0.5) * 0.22);
+          for (let x = 0; x <= w; x += 12) {
+            const y = baseY + Math.sin(x * 0.016 + now * 0.0026 + scrubProgress * 7) * 19;
+            if (x === 0) motionCtx.moveTo(x, y);
+            else motionCtx.lineTo(x, y);
+          }
+          motionCtx.strokeStyle = 'rgba(59, 107, 255, 0.28)';
+          motionCtx.lineWidth = 2.5;
+          motionCtx.stroke();
+
+          blobs.forEach(function (b, i) {
+            const pullX = pointerPull.active ? (pointerPull.x - b.x) * 32 : 0;
+            const pullY = pointerPull.active ? (pointerPull.y - b.y) * 32 : 0;
+            const cx = b.x * w + pullX + Math.cos(now * 0.0014 * b.spd + i) * (18 + scrubProgress * 28);
+            const cy = b.y * h + pullY + Math.sin(now * 0.0017 * b.spd + i) * (16 + scrubProgress * 22);
+            const rad = b.r * (0.85 + scrubProgress * 0.35);
+
+            motionCtx.beginPath();
+            motionCtx.arc(cx, cy, rad, 0, Math.PI * 2);
+            motionCtx.fillStyle = b.fill;
+            motionCtx.fill();
+          });
+
+          for (let i = burstParticles.length - 1; i >= 0; i--) {
+            const p = burstParticles[i];
+            p.x += p.vx;
+            p.y += p.vy;
+            p.vx *= 0.96;
+            p.vy = p.vy * 0.96 + 0.08;
+            p.alpha -= 0.018;
+
+            if (p.alpha <= 0) {
+              burstParticles.splice(i, 1);
+              continue;
+            }
+
+            motionCtx.save();
+            motionCtx.globalAlpha = Math.max(p.alpha, 0);
+            motionCtx.fillStyle = p.color;
+            if (p.shape === 0) {
+              motionCtx.beginPath();
+              motionCtx.arc(p.x, p.y, p.size * 0.5, 0, Math.PI * 2);
+              motionCtx.fill();
+            } else if (p.shape === 1) {
+              motionCtx.fillRect(p.x - p.size * 0.5, p.y - p.size * 0.5, p.size, p.size);
+            } else {
+              motionCtx.beginPath();
+              motionCtx.moveTo(p.x, p.y - p.size * 0.6);
+              motionCtx.lineTo(p.x + p.size * 0.6, p.y + p.size * 0.5);
+              motionCtx.lineTo(p.x - p.size * 0.6, p.y + p.size * 0.5);
+              motionCtx.closePath();
+              motionCtx.fill();
+            }
+            motionCtx.restore();
+          }
+        }
+        window.requestAnimationFrame(renderMotionCanvas);
+      }
+
+      // Scroll-Driven Left-to-Right Horizontal Motion
+      const servicesSection = document.getElementById('services');
+      const servicesRow = document.getElementById('services-glide-row');
+      const projectsSection = document.getElementById('projects');
+      const projectsRow = document.getElementById('projects-glide-row');
+
+      function sectionProgress(sec) {
+        if (!sec) return 0;
+        const rect = sec.getBoundingClientRect();
+        const total = sec.offsetHeight - window.innerHeight;
+        if (total <= 0) return 0;
+        return Math.min(Math.max(-rect.top / total, 0), 1);
+      }
+
+      function stageScrubProgress(sec) {
+        if (!sec) return 0.5;
+        const rect = sec.getBoundingClientRect();
+        const totalSpan = window.innerHeight + rect.height;
+        if (totalSpan <= 0) return 0.5;
+        return Math.min(Math.max((window.innerHeight - rect.top) / totalSpan, 0), 1);
+      }
+
+      function glideLeftToRight(row, progress) {
+        if (!row) return;
+        const containerWidth = row.parentElement ? row.parentElement.clientWidth : window.innerWidth;
+        const maxShift = Math.max(row.scrollWidth - containerWidth + 32, 0);
+        const offsetX = -progress * maxShift;
+        row.style.transform = 'translate3d(' + offsetX.toFixed(1) + 'px, 0, 0)';
+      }
+
+      let ticking = false;
+      function onScrollOrResize() {
+        ticking = false;
+        const currentY = window.scrollY || 0;
+        const maxScroll = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+        const pageProg = Math.min(Math.max(currentY / maxScroll, 0), 1);
+
+        scrollVelocity = Math.max(Math.min((currentY - lastScrollY) * 0.16, 12), -12);
+        lastScrollY = currentY;
+
+        document.documentElement.style.setProperty('--page-progress', pageProg.toFixed(4));
+        document.documentElement.style.setProperty('--scroll-vel', scrollVelocity.toFixed(2));
+
+        if (!prefersReduced) {
+          kineticWords.forEach(function (word, idx) {
+            const tilt = scrollVelocity * (idx % 2 === 0 ? 0.65 : -0.65);
+            const lift = Math.abs(scrollVelocity) * -0.5;
+            word.style.transform = 'translate3d(0, ' + lift.toFixed(1) + 'px, 0) rotate(' + tilt.toFixed(1) + 'deg)';
+          });
+        }
+
+        glideLeftToRight(servicesRow, sectionProgress(servicesSection));
+        glideLeftToRight(projectsRow, sectionProgress(projectsSection));
+        scrubProgress = stageScrubProgress(stageSection);
+        document.documentElement.style.setProperty('--reel-scrub', scrubProgress.toFixed(3));
+      }
+
+      function scheduleScrollUpdate() {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(onScrollOrResize);
+        }
+      }
+
+      setInterval(function () {
+        if (prefersReduced) return;
+        scrollVelocity *= 0.74;
+        document.documentElement.style.setProperty('--scroll-vel', scrollVelocity.toFixed(2));
+        kineticWords.forEach(function (word) {
+          if (Math.abs(scrollVelocity) < 0.2) {
+            word.style.transform = '';
+          }
+        });
+      }, 90);
+
+      window.addEventListener('scroll', scheduleScrollUpdate, { passive: true });
+      window.addEventListener('resize', function () {
+        resizeMotionCanvas();
+        scheduleScrollUpdate();
+      }, { passive: true });
+
+      resizeMotionCanvas();
+      onScrollOrResize();
+      window.requestAnimationFrame(renderMotionCanvas);
+
+      // IntersectionObserver for Scroll Entrance Animations
+      const animTargets = document.querySelectorAll('.anim-target');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.14 }
+        );
+        animTargets.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        animTargets.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      // Contact form feedback
+      const contactForm = document.getElementById('contact-form');
+      const formStatus = document.getElementById('form-status');
+      if (contactForm) {
+        contactForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const nameInput = document.getElementById('sender-name');
+          const emailInput = document.getElementById('sender-email');
+          const msgInput = document.getElementById('sender-message');
+          const topicSelect = document.getElementById('sender-topic');
+
+          const name = nameInput ? nameInput.value.trim() : '';
+          const email = emailInput ? emailInput.value.trim() : '';
+          const msg = msgInput ? msgInput.value.trim() : '';
+          const topic = topicSelect ? topicSelect.value : 'General';
+
+          if (!name || !email || !msg) {
+            if (formStatus) formStatus.textContent = 'Please complete your name, email, and message.';
+            notify('Please complete required fields');
+            return;
+          }
+
+          if (formStatus) {
+            formStatus.textContent = 'Note prepared for ' + name + ' (' + topic + ').';
+          }
+          notify('Message ready to send');
+          contactForm.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
